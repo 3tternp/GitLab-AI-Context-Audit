@@ -137,13 +137,6 @@ The workaround only edits text. The block, the key-file links and any group cust
 - The log check finds the glab URL only if your proxy logs full URLs (TLS inspection) or the client used HTTP.
 - A clean result does not prove that no agent followed the block in the past.
 
-## Tests
-
-```bash
-bash tests/run-tests.sh        # 40 offline tests, no GitLab, no root, no internet
-shellcheck gitlab-ai-context-audit.sh tests/run-tests.sh
-```
-
 CI runs ShellCheck and the tests on Ubuntu and macOS.
 
 ## References
